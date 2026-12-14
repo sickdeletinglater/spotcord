@@ -27,12 +27,6 @@ const std::regex& inlinePattern()
     return pattern;
 }
 
-const std::regex& whitespacePattern()
-{
-    static const std::regex pattern(R"(\s+)");
-    return pattern;
-}
-
 const std::regex& swearPattern()
 {
     static const std::regex pattern(
